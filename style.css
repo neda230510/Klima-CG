@@ -1,0 +1,501 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f3;
+    color: #26352c;
+}
+
+/* HEADER */
+
+header {
+    background-color: #193e30;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.logo p {
+    font-size: 13px;
+    color: #c5dacb;
+    margin: 5px 0 0;
+}
+
+header span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* GLAVNI SADRZAJ */
+
+main {
+    max-width: 1500px;
+    margin: auto;
+    padding: 30px 5%;
+}
+
+.uvod {
+    margin-bottom: 25px;
+}
+
+.uvod h2 {
+    font-size: 30px;
+    color: #193e30;
+    margin: 0;
+}
+
+.uvod p {
+    color: #637267;
+    font-size: 15px;
+}
+
+/* RASPORED PANELA */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* LIJEVI PANEL - PARAMETRI */
+
+.parametri {
+    background-color: white;
+    border: 1px solid #dce5da;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.parametri h2 {
+    color: #193e30;
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 22px;
+    background-color: #f8faf7;
+    border: 1px solid #cbd8c9;
+    border-radius: 6px;
+    color: #26352c;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+select:focus {
+    outline: 2px solid #39724e;
+}
+
+/* DUGME ZA ANALIZU I PREDIKCIJU */
+
+#analiziraj {
+    width: 100%;
+    background-color: #193e30;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#analiziraj:hover {
+    background-color: #39724e;
+}
+
+/* INFORMACIJE ISPOD PARAMETARA */
+
+.informacije {
+    background-color: #edf3eb;
+    padding: 15px;
+    border-radius: 6px;
+    margin-top: 25px;
+    border-left: 3px solid #39724e;
+}
+
+.informacije h3 {
+    color: #193e30;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+.informacije p {
+    font-size: 13px;
+    color: #637267;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* DESNI PANEL - REZULTATI */
+
+.rezultati {
+    background-color: white;
+    border: 1px solid #dce5da;
+    border-radius: 12px;
+    padding: 25px;
+    min-height: 520px;
+    min-width: 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+}
+
+.rezultati h2 {
+    color: #193e30;
+    font-size: 23px;
+    margin-top: 0;
+}
+
+#opisRezultata {
+    color: #637267;
+    font-size: 14px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e1e8df;
+}
+
+/* STATISTICKI POKAZATELJI */
+
+#statistika {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.statistika-kartica {
+    background-color: #edf3eb;
+    border-left: 4px solid #39724e;
+    border-radius: 8px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.statistika-kartica p {
+    color: #637267;
+    font-size: 13px;
+    margin: 0;
+}
+
+.statistika-kartica h3 {
+    color: #193e30;
+    font-size: 26px;
+    margin: 12px 0 0;
+    overflow-wrap: break-word;
+}
+
+/* TABELA ISTORIJSKIH PODATAKA */
+
+.istorijska-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.istorijska-tabela th {
+    background-color: #193e30;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+.istorijska-tabela td {
+    padding: 12px;
+    border: 1px solid #d5ded3;
+    text-align: center;
+}
+
+.istorijska-tabela tr:nth-child(even) {
+    background-color: #edf3eb;
+}
+
+.istorijska-tabela tbody th {
+    background-color: #dce8da;
+    color: #193e30;
+    border: 1px solid #d5ded3;
+}
+
+/* GRAFIKONI */
+
+#grafikoni {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.grafikon {
+    background-color: white;
+    border: 1px solid #dce5da;
+    border-radius: 8px;
+    padding: 20px;
+    min-width: 0;
+    overflow-x: auto;
+}
+
+.grafikon h3 {
+    color: #193e30;
+    font-size: 16px;
+    margin-top: 0;
+}
+
+.grafikon p {
+    font-size: 13px;
+    color: #637267;
+    line-height: 1.6;
+}
+
+canvas {
+    max-width: 100%;
+}
+
+/* SAVJET ZA RACIONALNO NAVODNJAVANJE */
+
+#zakljucak {
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+#zakljucak:not(:empty) {
+    background-color: #edf3eb;
+    border-left: 4px solid #39724e;
+    border-radius: 6px;
+    padding: 20px;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+#zakljucak h3 {
+    color: #193e30;
+    margin-top: 0;
+}
+
+#zakljucak ul {
+    padding-left: 22px;
+}
+
+#zakljucak li {
+    margin-bottom: 6px;
+}
+
+/* NAPOMENE I OGRANICENJA PREDIKCIJE */
+
+.napomena {
+    color: #637267;
+    font-size: 12px;
+    border-top: 1px solid #cbd8c9;
+    padding-top: 12px;
+    margin-top: 20px;
+}
+
+/* IZVORI PODATAKA */
+
+.izvori {
+    margin-top: 25px;
+    padding: 20px 25px;
+    background-color: white;
+    border: 1px solid #dce5da;
+    border-radius: 8px;
+}
+
+.izvori h3 {
+    font-size: 16px;
+    color: #193e30;
+    margin-top: 0;
+}
+
+.izvori p {
+    font-size: 13px;
+    color: #637267;
+}
+
+.izvori a {
+    color: #39724e;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #193e30;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 6px;
+}
+
+/* RESPONZIVNOST */
+
+@media (max-width: 900px) {
+
+    .dashboard {
+        grid-template-columns: 230px 1fr;
+        gap: 15px;
+    }
+
+    #statistika {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        align-items: start;
+        gap: 15px;
+    }
+
+    main {
+        padding: 20px 4%;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .rezultati {
+        min-height: 300px;
+        padding: 15px;
+    }
+
+    .uvod h2 {
+        font-size: 25px;
+    }
+
+    .statistika-kartica h3 {
+        font-size: 22px;
+    }
+
+    .istorijska-tabela {
+        font-size: 12px;
+    }
+
+    .istorijska-tabela th,
+    .istorijska-tabela td {
+        padding: 8px;
+    }
+
+    .grafikon {
+        padding: 12px;
+    }
+}
+/* PREPORUKE ZA POLJOPRIVREDNU KULTURU */
+
+.preporuka-kultura {
+    background-color: white;
+    border: 1px solid #cbd8c9;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.preporuka-kultura h3 {
+    color: #193e30;
+    font-size: 17px;
+}
+
+.napomena-kultura {
+    font-size: 12px;
+    color: #637267;
+}
+/* INDIKATOR NAVODNJAVANJA */
+
+.indikator {
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.nivo-upozorenja {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.krug {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: currentColor;
+    display: inline-block;
+}
+
+.naslov-savjeta {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+#zakljucak .indikator h3 {
+    font-size: 19px;
+    color: inherit;
+    line-height: 1.5;
+}
+
+/* ZELENI INDIKATOR */
+
+.zelena {
+    background-color: #e1efdf;
+    color: #28633a;
+    border-color: #39724e;
+}
+
+/* ZUTI INDIKATOR */
+
+.zuta {
+    background-color: #fff4d8;
+    color: #8a6515;
+    border-color: #d9a52e;
+}
+
+/* CRVENI INDIKATOR */
+
+.crvena {
+    background-color: #fbe5e2;
+    color: #a83232;
+    border-color: #c44b3d;
+}
+
+/* SIVI INDIKATOR */
+
+.siva {
+    background-color: #eeeeee;
+    color: #666666;
+    border-color: #999999;
+}

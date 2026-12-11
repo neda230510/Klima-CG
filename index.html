@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="me">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klima CG</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Klima CG</h1>
+            <p>Klimatski analitički centar</p>
+        </div>
+
+        <span>ZELENA AGENDA | CRNA GORA</span>
+    </header>
+
+    <main>
+
+        <section class="uvod">
+            <h2>Klimatski kalkulator</h2>
+            <p>Analiza klimatskih podataka za održivu poljoprivredu.</p>
+        </section>
+
+        <!-- IZBOR VRSTE ANALIZE -->
+
+       
+
+        </div>
+
+        <div class="dashboard">
+
+            <!-- PARAMETRI ANALIZE -->
+
+            <section class="parametri">
+
+                <h2>Parametri analize</h2>
+
+                <label for="grad">Lokacija</label>
+
+                <select id="grad">
+                    <option>Podgorica</option>
+                    <option>Nikšić</option>
+                    <option>Bar</option>
+                    <option>Kolašin</option>
+                </select>
+
+                <label for="godina">Godina</label>
+
+                <select id="godina">
+                    <option value="2025">2025</option>
+                </select>
+
+                <label for="mjesec">Vremenski period</label>
+
+                <select id="mjesec">
+                    <option value="0">Cijela godina</option>
+                    <option value="1">Januar</option>
+                    <option value="2">Februar</option>
+                    <option value="3">Mart</option>
+                    <option value="4">April</option>
+                    <option value="5">Maj</option>
+                    <option value="6">Jun</option>
+                    <option value="7">Jul</option>
+                    <option value="8">Avgust</option>
+                    <option value="9">Septembar</option>
+                    <option value="10">Oktobar</option>
+                    <option value="11">Novembar</option>
+                    <option value="12">Decembar</option>
+                </select>
+
+                <label for="kultura">Poljoprivredna kultura</label>
+
+<select id="kultura">
+    <option value="paradajz">Paradajz</option>
+    <option value="krompir">Krompir</option>
+    <option value="vinovaLoza">Vinova loza</option>
+    <option value="maslina">Maslina</option>
+    <option value="jabuka">Jabuka</option>
+    <option value="kukuruz">Kukuruz</option>
+</select>
+
+                <button id="analiziraj">
+    Izvrši analizu i predikciju
+                </button>
+
+                <div class="informacije">
+                    <h3>O podacima</h3>
+                    <p>
+                        Analiza se zasniva na javno dostupnim
+                        meteorološkim podacima ZHMS-a.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- REZULTATI ANALIZE -->
+
+            <section class="rezultati">
+
+                <h2>Rezultati analize</h2>
+
+                <p id="opisRezultata">
+                    Odaberite parametre i pokrenite analizu.
+                </p>
+                    <div id="statistika"></div>
+                    <div id="zakljucak"></div>
+                    <div id="grafikoni"></div>
+
+            </section>
+
+        </div>
+
+        <!-- IZVORI -->
+
+        <section class="izvori">
+
+            <h3>Izvori podataka</h3>
+
+            <p>
+                Zavod za hidrometeorologiju i seizmologiju
+                Crne Gore – meteorološki godišnjaci i bilteni o suši.
+            </p>
+
+            <a href="https://www.meteo.co.me/page.php?keyword=reports"
+               target="_blank">
+                Zvanični izvještaji ZHMS-a
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Klima CG | Održiva poljoprivreda</p>
+        <p>© 2026 Neda Lazarević | UDG – FIST</p>
+    </footer>
+
+</body>
+</html>

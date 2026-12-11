@@ -1,0 +1,1010 @@
+[
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 1,
+        "temperatura": 10.8,
+        "padavine": 233.5
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 2,
+        "temperatura": 9.2,
+        "padavine": 25.8
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 3,
+        "temperatura": 12.2,
+        "padavine": 137.6
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 4,
+        "temperatura": 14.2,
+        "padavine": 64
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 5,
+        "temperatura": 19.9,
+        "padavine": 92.9
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 6,
+        "temperatura": 23.8,
+        "padavine": 65.1
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 7,
+        "temperatura": 27.2,
+        "padavine": 40.2
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 8,
+        "temperatura": 26.4,
+        "padavine": 170.3
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 9,
+        "temperatura": 24,
+        "padavine": 39.3
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 10,
+        "temperatura": 20.5,
+        "padavine": 88
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 11,
+        "temperatura": 14.8,
+        "padavine": 245.1
+    },
+    {
+        "grad": "Bar",
+        "godina": 2023,
+        "mjesec": 12,
+        "temperatura": 11.4,
+        "padavine": 98.2
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 1,
+        "temperatura": null,
+        "padavine": 511.4
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 2,
+        "temperatura": -0.3,
+        "padavine": 171.2
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 3,
+        "temperatura": 4.8,
+        "padavine": 172
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 4,
+        "temperatura": 5.7,
+        "padavine": 180.3
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 5,
+        "temperatura": 12.5,
+        "padavine": 176.2
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 6,
+        "temperatura": 16.1,
+        "padavine": 108.7
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 7,
+        "temperatura": 19.6,
+        "padavine": 40.8
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 8,
+        "temperatura": 18.1,
+        "padavine": 87.2
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 9,
+        "temperatura": 15.7,
+        "padavine": 59.5
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 10,
+        "temperatura": 11.6,
+        "padavine": 129.6
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 11,
+        "temperatura": 5.1,
+        "padavine": 641.4
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2023,
+        "mjesec": 12,
+        "temperatura": 2.3,
+        "padavine": 221.9
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 1,
+        "temperatura": 4.1,
+        "padavine": 430.9
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 2,
+        "temperatura": 3.3,
+        "padavine": 139.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 3,
+        "temperatura": 7.4,
+        "padavine": 105.8
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 4,
+        "temperatura": 9.2,
+        "padavine": 86.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 5,
+        "temperatura": 15.3,
+        "padavine": 218.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 6,
+        "temperatura": 19.3,
+        "padavine": 122.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 7,
+        "temperatura": 23.8,
+        "padavine": 80.5
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 8,
+        "temperatura": 22.1,
+        "padavine": 210.7
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 9,
+        "temperatura": 19.7,
+        "padavine": 77.6
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 10,
+        "temperatura": 14.7,
+        "padavine": 73.8
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 11,
+        "temperatura": 7.5,
+        "padavine": 518.4
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2023,
+        "mjesec": 12,
+        "temperatura": 5.1,
+        "padavine": 143.6
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 1,
+        "temperatura": 8.8,
+        "padavine": 347.6
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 2,
+        "temperatura": 7.8,
+        "padavine": 88.5
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 3,
+        "temperatura": 12,
+        "padavine": 155.3
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 4,
+        "temperatura": 14.2,
+        "padavine": 122.5
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 5,
+        "temperatura": 20.4,
+        "padavine": 148.8
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 6,
+        "temperatura": 24.7,
+        "padavine": 57.3
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 7,
+        "temperatura": 29.6,
+        "padavine": 34.3
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 8,
+        "temperatura": 27.8,
+        "padavine": 191.5
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 9,
+        "temperatura": 25.1,
+        "padavine": 64.4
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 10,
+        "temperatura": 19.7,
+        "padavine": 138.2
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 11,
+        "temperatura": 11.7,
+        "padavine": 490.4
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2023,
+        "mjesec": 12,
+        "temperatura": 9.2,
+        "padavine": 100.4
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 1,
+        "temperatura": 10.5,
+        "padavine": 132.6
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 2,
+        "temperatura": 12.6,
+        "padavine": 123.6
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 3,
+        "temperatura": 13.7,
+        "padavine": 155.6
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 4,
+        "temperatura": 16.4,
+        "padavine": 101.3
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 5,
+        "temperatura": 20.1,
+        "padavine": 113.9
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 6,
+        "temperatura": 24.9,
+        "padavine": 42.2
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 7,
+        "temperatura": 27.5,
+        "padavine": 16.2
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 8,
+        "temperatura": 27.2,
+        "padavine": 24.8
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 9,
+        "temperatura": 22.4,
+        "padavine": 212.7
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 10,
+        "temperatura": 18.7,
+        "padavine": 77.8
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 11,
+        "temperatura": 13.4,
+        "padavine": 83.6
+    },
+    {
+        "grad": "Bar",
+        "godina": 2024,
+        "mjesec": 12,
+        "temperatura": 11.0,
+        "padavine": 245.3
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 1,
+        "temperatura": 0.6,
+        "padavine": 187.1
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 2,
+        "temperatura": 4.6,
+        "padavine": 191.6
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 3,
+        "temperatura": 6.3,
+        "padavine": 199.5
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 4,
+        "temperatura": 10,
+        "padavine": 123.4
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 5,
+        "temperatura": 12.9,
+        "padavine": 78.6
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 6,
+        "temperatura": null,
+        "padavine": null
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 7,
+        "temperatura": 20.4,
+        "padavine": 19.2
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 8,
+        "temperatura": 19.7,
+        "padavine": 32.1
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 9,
+        "temperatura": 13.8,
+        "padavine": 278.5
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 10,
+        "temperatura": 10.6,
+        "padavine": 181.5
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 11,
+        "temperatura": 2.5,
+        "padavine": 249.7
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2024,
+        "mjesec": 12,
+        "temperatura": 0.8,
+        "padavine": 194.0
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 1,
+        "temperatura": 4,
+        "padavine": 127.3
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 2,
+        "temperatura": 7.2,
+        "padavine": 333.4
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 3,
+        "temperatura": 8.5,
+        "padavine": 198.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 4,
+        "temperatura": 13.1,
+        "padavine": 83.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 5,
+        "temperatura": 15.6,
+        "padavine": 143.6
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 6,
+        "temperatura": 22,
+        "padavine": 110.2
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 7,
+        "temperatura": 25.1,
+        "padavine": 48.2
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 8,
+        "temperatura": 25.3,
+        "padavine": 38.7
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 9,
+        "temperatura": 17,
+        "padavine": 228.2
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 10,
+        "temperatura": 13.8,
+        "padavine": 215.6
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 11,
+        "temperatura": 6.7,
+        "padavine": 171
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2024,
+        "mjesec": 12,
+        "temperatura": 4.7,
+        "padavine": 195.7
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 1,
+        "temperatura": 7.8,
+        "padavine": 151
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 2,
+        "temperatura": 11.9,
+        "padavine": 126.8
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 3,
+        "temperatura": 13.1,
+        "padavine": 203.6
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 4,
+        "temperatura": 17.7,
+        "padavine": 68.9
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 5,
+        "temperatura": 20.5,
+        "padavine": 114.6
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 6,
+        "temperatura": 27.3,
+        "padavine": 107.2
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 7,
+        "temperatura": 30.9,
+        "padavine": 21.6
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 8,
+        "temperatura": 30.5,
+        "padavine": 45.5
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 9,
+        "temperatura": 22.5,
+        "padavine": 289
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 10,
+        "temperatura": 18.1,
+        "padavine": 162.3
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 11,
+        "temperatura": 11,
+        "padavine": 141.5
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2024,
+        "mjesec": 12,
+        "temperatura": 8.7,
+        "padavine": 213.5
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 1,
+        "temperatura": 11.6,
+        "padavine": 146.5
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 2,
+        "temperatura": 10.5,
+        "padavine": 104.2
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 3,
+        "temperatura": 13.3,
+        "padavine": 144.1
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 4,
+        "temperatura": 15.7,
+        "padavine": 75.7
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 5,
+        "temperatura": 19.1,
+        "padavine": 97.2
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 6,
+        "temperatura": 25.0,
+        "padavine": 0.8
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 7,
+        "temperatura": 26.0,
+        "padavine": 13.1
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 8,
+        "temperatura": 25.7,
+        "padavine": 40.1
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 9,
+        "temperatura": 23.1,
+        "padavine": 145.3
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 10,
+        "temperatura": 16.7,
+        "padavine": 274.9
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 11,
+        "temperatura": 14.3,
+        "padavine": 319.4
+    },
+    {
+        "grad": "Bar",
+        "godina": 2025,
+        "mjesec": 12,
+        "temperatura": 11.1,
+        "padavine": 65.6
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 1,
+        "temperatura": 1.3,
+        "padavine": 242.1
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 2,
+        "temperatura": null,
+        "padavine": 99.0
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 3,
+        "temperatura": 5.5,
+        "padavine": 309.9
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 4,
+        "temperatura": 8.8,
+        "padavine": 80.6
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 5,
+        "temperatura": 11.0,
+        "padavine": 107.7
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 6,
+        "temperatura": 18.4,
+        "padavine": 11.9
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 7,
+        "temperatura": 19.0,
+        "padavine": 59.7
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 8,
+        "temperatura": 17.7,
+        "padavine": 122.5
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 9,
+        "temperatura": 14.3,
+        "padavine": 103.4
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 10,
+        "temperatura": 7.7,
+        "padavine": 214.4
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 11,
+        "temperatura": 5.4,
+        "padavine": 551.4
+    },
+    {
+        "grad": "Kolašin",
+        "godina": 2025,
+        "mjesec": 12,
+        "temperatura": null,
+        "padavine": 58.2
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 1,
+        "temperatura": 5.1,
+        "padavine": 204.5
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 2,
+        "temperatura": 4.2,
+        "padavine": 188.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 3,
+        "temperatura": 8.1,
+        "padavine": 359.2
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 4,
+        "temperatura": 11.5,
+        "padavine": 65.2
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 5,
+        "temperatura": 14.2,
+        "padavine": 152.6
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 6,
+        "temperatura": 23.1,
+        "padavine": 9.1
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 7,
+        "temperatura": 24.0,
+        "padavine": 45.0
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 8,
+        "temperatura": 22.7,
+        "padavine": 173.8
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 9,
+        "temperatura": 18.4,
+        "padavine": 265.2
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 10,
+        "temperatura": 10.6,
+        "padavine": 152.4
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 11,
+        "temperatura": 8.0,
+        "padavine": 399.3
+    },
+    {
+        "grad": "Nikšić",
+        "godina": 2025,
+        "mjesec": 12,
+        "temperatura": 4.7,
+        "padavine": 89.0
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 1,
+        "temperatura": 8.6,
+        "padavine": 186.9
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 2,
+        "temperatura": 8.5,
+        "padavine": 104.2
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 3,
+        "temperatura": 12.5,
+        "padavine": 212.2
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 4,
+        "temperatura": 16.2,
+        "padavine": 62.0
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 5,
+        "temperatura": 19.6,
+        "padavine": 69.0
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 6,
+        "temperatura": 28.4,
+        "padavine": 43.3
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 7,
+        "temperatura": 29.6,
+        "padavine": 22.7
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 8,
+        "temperatura": 28.7,
+        "padavine": 74.4
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 9,
+        "temperatura": 24.4,
+        "padavine": 108.7
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 10,
+        "temperatura": 15.8,
+        "padavine": 170.0
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 11,
+        "temperatura": 12.7,
+        "padavine": 345.2
+    },
+    {
+        "grad": "Podgorica",
+        "godina": 2025,
+        "mjesec": 12,
+        "temperatura": 8.4,
+        "padavine": 69.1
+    }
+]
